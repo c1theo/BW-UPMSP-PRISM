@@ -1,0 +1,1150 @@
+{
+  "I_6_2_S_1-9_1": {
+    "suite": "Small",
+    "n": 6,
+    "m": 2,
+    "setup_range": "1-9",
+    "fanjul_2019_mip_cmax": 74
+  },
+  "I_6_2_S_1-49_1": {
+    "suite": "Small",
+    "n": 6,
+    "m": 2,
+    "setup_range": "1-49",
+    "fanjul_2019_mip_cmax": 95
+  },
+  "I_6_2_S_1-99_1": {
+    "suite": "Small",
+    "n": 6,
+    "m": 2,
+    "setup_range": "1-99",
+    "fanjul_2019_mip_cmax": 187
+  },
+  "I_6_2_S_1-124_1": {
+    "suite": "Small",
+    "n": 6,
+    "m": 2,
+    "setup_range": "1-124",
+    "fanjul_2019_mip_cmax": 164
+  },
+  "I_6_3_S_1-9_1": {
+    "suite": "Small",
+    "n": 6,
+    "m": 3,
+    "setup_range": "1-9",
+    "fanjul_2019_mip_cmax": 52
+  },
+  "I_6_3_S_1-49_1": {
+    "suite": "Small",
+    "n": 6,
+    "m": 3,
+    "setup_range": "1-49",
+    "fanjul_2019_mip_cmax": 95
+  },
+  "I_6_3_S_1-99_1": {
+    "suite": "Small",
+    "n": 6,
+    "m": 3,
+    "setup_range": "1-99",
+    "fanjul_2019_mip_cmax": 58
+  },
+  "I_6_3_S_1-124_1": {
+    "suite": "Small",
+    "n": 6,
+    "m": 3,
+    "setup_range": "1-124",
+    "fanjul_2019_mip_cmax": 119
+  },
+  "I_6_4_S_1-9_1": {
+    "suite": "Small",
+    "n": 6,
+    "m": 4,
+    "setup_range": "1-9",
+    "fanjul_2019_mip_cmax": 42
+  },
+  "I_6_4_S_1-49_1": {
+    "suite": "Small",
+    "n": 6,
+    "m": 4,
+    "setup_range": "1-49",
+    "fanjul_2019_mip_cmax": 75
+  },
+  "I_6_4_S_1-99_1": {
+    "suite": "Small",
+    "n": 6,
+    "m": 4,
+    "setup_range": "1-99",
+    "fanjul_2019_mip_cmax": 26
+  },
+  "I_6_4_S_1-124_1": {
+    "suite": "Small",
+    "n": 6,
+    "m": 4,
+    "setup_range": "1-124",
+    "fanjul_2019_mip_cmax": 77
+  },
+  "I_6_5_S_1-9_1": {
+    "suite": "Small",
+    "n": 6,
+    "m": 5,
+    "setup_range": "1-9",
+    "fanjul_2019_mip_cmax": 52
+  },
+  "I_6_5_S_1-49_1": {
+    "suite": "Small",
+    "n": 6,
+    "m": 5,
+    "setup_range": "1-49",
+    "fanjul_2019_mip_cmax": 47
+  },
+  "I_6_5_S_1-99_1": {
+    "suite": "Small",
+    "n": 6,
+    "m": 5,
+    "setup_range": "1-99",
+    "fanjul_2019_mip_cmax": 69
+  },
+  "I_6_5_S_1-124_1": {
+    "suite": "Small",
+    "n": 6,
+    "m": 5,
+    "setup_range": "1-124",
+    "fanjul_2019_mip_cmax": 52
+  },
+  "I_8_2_S_1-9_1": {
+    "suite": "Small",
+    "n": 8,
+    "m": 2,
+    "setup_range": "1-9",
+    "fanjul_2019_mip_cmax": 88
+  },
+  "I_8_2_S_1-49_1": {
+    "suite": "Small",
+    "n": 8,
+    "m": 2,
+    "setup_range": "1-49",
+    "fanjul_2019_mip_cmax": 167
+  },
+  "I_8_2_S_1-99_1": {
+    "suite": "Small",
+    "n": 8,
+    "m": 2,
+    "setup_range": "1-99",
+    "fanjul_2019_mip_cmax": 263
+  },
+  "I_8_2_S_1-124_1": {
+    "suite": "Small",
+    "n": 8,
+    "m": 2,
+    "setup_range": "1-124",
+    "fanjul_2019_mip_cmax": 211
+  },
+  "I_8_3_S_1-9_1": {
+    "suite": "Small",
+    "n": 8,
+    "m": 3,
+    "setup_range": "1-9",
+    "fanjul_2019_mip_cmax": 72
+  },
+  "I_8_3_S_1-49_1": {
+    "suite": "Small",
+    "n": 8,
+    "m": 3,
+    "setup_range": "1-49",
+    "fanjul_2019_mip_cmax": 103
+  },
+  "I_8_3_S_1-99_1": {
+    "suite": "Small",
+    "n": 8,
+    "m": 3,
+    "setup_range": "1-99",
+    "fanjul_2019_mip_cmax": 126
+  },
+  "I_8_3_S_1-124_1": {
+    "suite": "Small",
+    "n": 8,
+    "m": 3,
+    "setup_range": "1-124",
+    "fanjul_2019_mip_cmax": 140
+  },
+  "I_8_4_S_1-9_1": {
+    "suite": "Small",
+    "n": 8,
+    "m": 4,
+    "setup_range": "1-9",
+    "fanjul_2019_mip_cmax": 62
+  },
+  "I_8_4_S_1-49_1": {
+    "suite": "Small",
+    "n": 8,
+    "m": 4,
+    "setup_range": "1-49",
+    "fanjul_2019_mip_cmax": 87
+  },
+  "I_8_4_S_1-99_1": {
+    "suite": "Small",
+    "n": 8,
+    "m": 4,
+    "setup_range": "1-99",
+    "fanjul_2019_mip_cmax": 74
+  },
+  "I_8_4_S_1-124_1": {
+    "suite": "Small",
+    "n": 8,
+    "m": 4,
+    "setup_range": "1-124",
+    "fanjul_2019_mip_cmax": 106
+  },
+  "I_8_5_S_1-9_1": {
+    "suite": "Small",
+    "n": 8,
+    "m": 5,
+    "setup_range": "1-9",
+    "fanjul_2019_mip_cmax": 43
+  },
+  "I_8_5_S_1-49_1": {
+    "suite": "Small",
+    "n": 8,
+    "m": 5,
+    "setup_range": "1-49",
+    "fanjul_2019_mip_cmax": 42
+  },
+  "I_8_5_S_1-99_1": {
+    "suite": "Small",
+    "n": 8,
+    "m": 5,
+    "setup_range": "1-99",
+    "fanjul_2019_mip_cmax": 50
+  },
+  "I_8_5_S_1-124_1": {
+    "suite": "Small",
+    "n": 8,
+    "m": 5,
+    "setup_range": "1-124",
+    "fanjul_2019_mip_cmax": 55
+  },
+  "I_10_2_S_1-9_1": {
+    "suite": "Small",
+    "n": 10,
+    "m": 2,
+    "setup_range": "1-9",
+    "fanjul_2019_mip_cmax": 169
+  },
+  "I_10_2_S_1-49_1": {
+    "suite": "Small",
+    "n": 10,
+    "m": 2,
+    "setup_range": "1-49",
+    "fanjul_2019_mip_cmax": 213
+  },
+  "I_10_2_S_1-99_1": {
+    "suite": "Small",
+    "n": 10,
+    "m": 2,
+    "setup_range": "1-99",
+    "fanjul_2019_mip_cmax": 220
+  },
+  "I_10_2_S_1-124_1": {
+    "suite": "Small",
+    "n": 10,
+    "m": 2,
+    "setup_range": "1-124",
+    "fanjul_2019_mip_cmax": 288
+  },
+  "I_10_3_S_1-9_1": {
+    "suite": "Small",
+    "n": 10,
+    "m": 3,
+    "setup_range": "1-9",
+    "fanjul_2019_mip_cmax": 79
+  },
+  "I_10_3_S_1-49_1": {
+    "suite": "Small",
+    "n": 10,
+    "m": 3,
+    "setup_range": "1-49",
+    "fanjul_2019_mip_cmax": 88
+  },
+  "I_10_3_S_1-99_1": {
+    "suite": "Small",
+    "n": 10,
+    "m": 3,
+    "setup_range": "1-99",
+    "fanjul_2019_mip_cmax": 174
+  },
+  "I_10_3_S_1-124_1": {
+    "suite": "Small",
+    "n": 10,
+    "m": 3,
+    "setup_range": "1-124",
+    "fanjul_2019_mip_cmax": 136
+  },
+  "I_10_4_S_1-9_1": {
+    "suite": "Small",
+    "n": 10,
+    "m": 4,
+    "setup_range": "1-9",
+    "fanjul_2019_mip_cmax": 67
+  },
+  "I_10_4_S_1-49_1": {
+    "suite": "Small",
+    "n": 10,
+    "m": 4,
+    "setup_range": "1-49",
+    "fanjul_2019_mip_cmax": 90
+  },
+  "I_10_4_S_1-99_1": {
+    "suite": "Small",
+    "n": 10,
+    "m": 4,
+    "setup_range": "1-99",
+    "fanjul_2019_mip_cmax": 119
+  },
+  "I_10_4_S_1-124_1": {
+    "suite": "Small",
+    "n": 10,
+    "m": 4,
+    "setup_range": "1-124",
+    "fanjul_2019_mip_cmax": 111
+  },
+  "I_10_5_S_1-9_1": {
+    "suite": "Small",
+    "n": 10,
+    "m": 5,
+    "setup_range": "1-9",
+    "fanjul_2019_mip_cmax": 91
+  },
+  "I_10_5_S_1-49_1": {
+    "suite": "Small",
+    "n": 10,
+    "m": 5,
+    "setup_range": "1-49",
+    "fanjul_2019_mip_cmax": 66
+  },
+  "I_10_5_S_1-99_1": {
+    "suite": "Small",
+    "n": 10,
+    "m": 5,
+    "setup_range": "1-99",
+    "fanjul_2019_mip_cmax": 68
+  },
+  "I_10_5_S_1-124_1": {
+    "suite": "Small",
+    "n": 10,
+    "m": 5,
+    "setup_range": "1-124",
+    "fanjul_2019_mip_cmax": 91
+  },
+  "I_12_2_S_1-9_1": {
+    "suite": "Small",
+    "n": 12,
+    "m": 2,
+    "setup_range": "1-9",
+    "fanjul_2019_mip_cmax": 264
+  },
+  "I_12_2_S_1-49_1": {
+    "suite": "Small",
+    "n": 12,
+    "m": 2,
+    "setup_range": "1-49",
+    "fanjul_2019_mip_cmax": 260
+  },
+  "I_12_2_S_1-99_1": {
+    "suite": "Small",
+    "n": 12,
+    "m": 2,
+    "setup_range": "1-99",
+    "fanjul_2019_mip_cmax": 276
+  },
+  "I_12_2_S_1-124_1": {
+    "suite": "Small",
+    "n": 12,
+    "m": 2,
+    "setup_range": "1-124",
+    "fanjul_2019_mip_cmax": 202
+  },
+  "I_12_3_S_1-9_1": {
+    "suite": "Small",
+    "n": 12,
+    "m": 3,
+    "setup_range": "1-9",
+    "fanjul_2019_mip_cmax": 140
+  },
+  "I_12_3_S_1-49_1": {
+    "suite": "Small",
+    "n": 12,
+    "m": 3,
+    "setup_range": "1-49",
+    "fanjul_2019_mip_cmax": 139
+  },
+  "I_12_3_S_1-99_1": {
+    "suite": "Small",
+    "n": 12,
+    "m": 3,
+    "setup_range": "1-99",
+    "fanjul_2019_mip_cmax": 157
+  },
+  "I_12_3_S_1-124_1": {
+    "suite": "Small",
+    "n": 12,
+    "m": 3,
+    "setup_range": "1-124",
+    "fanjul_2019_mip_cmax": 239
+  },
+  "I_12_4_S_1-9_1": {
+    "suite": "Small",
+    "n": 12,
+    "m": 4,
+    "setup_range": "1-9",
+    "fanjul_2019_mip_cmax": 79
+  },
+  "I_12_4_S_1-49_1": {
+    "suite": "Small",
+    "n": 12,
+    "m": 4,
+    "setup_range": "1-49",
+    "fanjul_2019_mip_cmax": 110
+  },
+  "I_12_4_S_1-99_1": {
+    "suite": "Small",
+    "n": 12,
+    "m": 4,
+    "setup_range": "1-99",
+    "fanjul_2019_mip_cmax": 135
+  },
+  "I_12_4_S_1-124_1": {
+    "suite": "Small",
+    "n": 12,
+    "m": 4,
+    "setup_range": "1-124",
+    "fanjul_2019_mip_cmax": 111
+  },
+  "I_12_5_S_1-9_1": {
+    "suite": "Small",
+    "n": 12,
+    "m": 5,
+    "setup_range": "1-9",
+    "fanjul_2019_mip_cmax": 80
+  },
+  "I_12_5_S_1-49_1": {
+    "suite": "Small",
+    "n": 12,
+    "m": 5,
+    "setup_range": "1-49",
+    "fanjul_2019_mip_cmax": 67
+  },
+  "I_12_5_S_1-99_1": {
+    "suite": "Small",
+    "n": 12,
+    "m": 5,
+    "setup_range": "1-99",
+    "fanjul_2019_mip_cmax": 68
+  },
+  "I_12_5_S_1-124_1": {
+    "suite": "Small",
+    "n": 12,
+    "m": 5,
+    "setup_range": "1-124",
+    "fanjul_2019_mip_cmax": 91
+  },
+  "I_50_10_S_1-9_1": {
+    "suite": "Large",
+    "n": 50,
+    "m": 10,
+    "setup_range": "1-9",
+    "fanjul_2019_mip_cmax": 65
+  },
+  "I_50_10_S_1-49_1": {
+    "suite": "Large",
+    "n": 50,
+    "m": 10,
+    "setup_range": "1-49",
+    "fanjul_2019_mip_cmax": 75
+  },
+  "I_50_10_S_1-99_1": {
+    "suite": "Large",
+    "n": 50,
+    "m": 10,
+    "setup_range": "1-99",
+    "fanjul_2019_mip_cmax": 106
+  },
+  "I_50_10_S_1-124_1": {
+    "suite": "Large",
+    "n": 50,
+    "m": 10,
+    "setup_range": "1-124",
+    "fanjul_2019_mip_cmax": 106
+  },
+  "I_50_15_S_1-9_1": {
+    "suite": "Large",
+    "n": 50,
+    "m": 15,
+    "setup_range": "1-9",
+    "fanjul_2019_mip_cmax": 33
+  },
+  "I_50_15_S_1-49_1": {
+    "suite": "Large",
+    "n": 50,
+    "m": 15,
+    "setup_range": "1-49",
+    "fanjul_2019_mip_cmax": 55
+  },
+  "I_50_15_S_1-99_1": {
+    "suite": "Large",
+    "n": 50,
+    "m": 15,
+    "setup_range": "1-99",
+    "fanjul_2019_mip_cmax": 67
+  },
+  "I_50_15_S_1-124_1": {
+    "suite": "Large",
+    "n": 50,
+    "m": 15,
+    "setup_range": "1-124",
+    "fanjul_2019_mip_cmax": 72
+  },
+  "I_50_20_S_1-9_1": {
+    "suite": "Large",
+    "n": 50,
+    "m": 20,
+    "setup_range": "1-9",
+    "fanjul_2019_mip_cmax": 28
+  },
+  "I_50_20_S_1-49_1": {
+    "suite": "Large",
+    "n": 50,
+    "m": 20,
+    "setup_range": "1-49",
+    "fanjul_2019_mip_cmax": 34
+  },
+  "I_50_20_S_1-99_1": {
+    "suite": "Large",
+    "n": 50,
+    "m": 20,
+    "setup_range": "1-99",
+    "fanjul_2019_mip_cmax": 42
+  },
+  "I_50_20_S_1-124_1": {
+    "suite": "Large",
+    "n": 50,
+    "m": 20,
+    "setup_range": "1-124",
+    "fanjul_2019_mip_cmax": 46
+  },
+  "I_50_25_S_1-9_1": {
+    "suite": "Large",
+    "n": 50,
+    "m": 25,
+    "setup_range": "1-9",
+    "fanjul_2019_mip_cmax": 22
+  },
+  "I_50_25_S_1-49_1": {
+    "suite": "Large",
+    "n": 50,
+    "m": 25,
+    "setup_range": "1-49",
+    "fanjul_2019_mip_cmax": 23
+  },
+  "I_50_25_S_1-99_1": {
+    "suite": "Large",
+    "n": 50,
+    "m": 25,
+    "setup_range": "1-99",
+    "fanjul_2019_mip_cmax": 29
+  },
+  "I_50_25_S_1-124_1": {
+    "suite": "Large",
+    "n": 50,
+    "m": 25,
+    "setup_range": "1-124",
+    "fanjul_2019_mip_cmax": 30
+  },
+  "I_50_30_S_1-9_1": {
+    "suite": "Large",
+    "n": 50,
+    "m": 30,
+    "setup_range": "1-9",
+    "fanjul_2019_mip_cmax": 11
+  },
+  "I_50_30_S_1-49_1": {
+    "suite": "Large",
+    "n": 50,
+    "m": 30,
+    "setup_range": "1-49",
+    "fanjul_2019_mip_cmax": 18
+  },
+  "I_50_30_S_1-99_1": {
+    "suite": "Large",
+    "n": 50,
+    "m": 30,
+    "setup_range": "1-99",
+    "fanjul_2019_mip_cmax": 21
+  },
+  "I_50_30_S_1-124_1": {
+    "suite": "Large",
+    "n": 50,
+    "m": 30,
+    "setup_range": "1-124",
+    "fanjul_2019_mip_cmax": 21
+  },
+  "I_100_10_S_1-9_1": {
+    "suite": "Large",
+    "n": 100,
+    "m": 10,
+    "setup_range": "1-9",
+    "fanjul_2019_mip_cmax": 114
+  },
+  "I_100_10_S_1-49_1": {
+    "suite": "Large",
+    "n": 100,
+    "m": 10,
+    "setup_range": "1-49",
+    "fanjul_2019_mip_cmax": 154
+  },
+  "I_100_10_S_1-99_1": {
+    "suite": "Large",
+    "n": 100,
+    "m": 10,
+    "setup_range": "1-99",
+    "fanjul_2019_mip_cmax": 200
+  },
+  "I_100_10_S_1-124_1": {
+    "suite": "Large",
+    "n": 100,
+    "m": 10,
+    "setup_range": "1-124",
+    "fanjul_2019_mip_cmax": 201
+  },
+  "I_100_15_S_1-9_1": {
+    "suite": "Large",
+    "n": 100,
+    "m": 15,
+    "setup_range": "1-9",
+    "fanjul_2019_mip_cmax": 61
+  },
+  "I_100_15_S_1-49_1": {
+    "suite": "Large",
+    "n": 100,
+    "m": 15,
+    "setup_range": "1-49",
+    "fanjul_2019_mip_cmax": 94
+  },
+  "I_100_15_S_1-99_1": {
+    "suite": "Large",
+    "n": 100,
+    "m": 15,
+    "setup_range": "1-99",
+    "fanjul_2019_mip_cmax": 109
+  },
+  "I_100_15_S_1-124_1": {
+    "suite": "Large",
+    "n": 100,
+    "m": 15,
+    "setup_range": "1-124",
+    "fanjul_2019_mip_cmax": 136
+  },
+  "I_100_20_S_1-9_1": {
+    "suite": "Large",
+    "n": 100,
+    "m": 20,
+    "setup_range": "1-9",
+    "fanjul_2019_mip_cmax": 41
+  },
+  "I_100_20_S_1-49_1": {
+    "suite": "Large",
+    "n": 100,
+    "m": 20,
+    "setup_range": "1-49",
+    "fanjul_2019_mip_cmax": 64
+  },
+  "I_100_20_S_1-99_1": {
+    "suite": "Large",
+    "n": 100,
+    "m": 20,
+    "setup_range": "1-99",
+    "fanjul_2019_mip_cmax": 81
+  },
+  "I_100_20_S_1-124_1": {
+    "suite": "Large",
+    "n": 100,
+    "m": 20,
+    "setup_range": "1-124",
+    "fanjul_2019_mip_cmax": 98
+  },
+  "I_100_25_S_1-9_1": {
+    "suite": "Large",
+    "n": 100,
+    "m": 25,
+    "setup_range": "1-9",
+    "fanjul_2019_mip_cmax": 27
+  },
+  "I_100_25_S_1-49_1": {
+    "suite": "Large",
+    "n": 100,
+    "m": 25,
+    "setup_range": "1-49",
+    "fanjul_2019_mip_cmax": 44
+  },
+  "I_100_25_S_1-99_1": {
+    "suite": "Large",
+    "n": 100,
+    "m": 25,
+    "setup_range": "1-99",
+    "fanjul_2019_mip_cmax": 65
+  },
+  "I_100_25_S_1-124_1": {
+    "suite": "Large",
+    "n": 100,
+    "m": 25,
+    "setup_range": "1-124",
+    "fanjul_2019_mip_cmax": 75
+  },
+  "I_100_30_S_1-9_1": {
+    "suite": "Large",
+    "n": 100,
+    "m": 30,
+    "setup_range": "1-9",
+    "fanjul_2019_mip_cmax": 25
+  },
+  "I_100_30_S_1-49_1": {
+    "suite": "Large",
+    "n": 100,
+    "m": 30,
+    "setup_range": "1-49",
+    "fanjul_2019_mip_cmax": 38
+  },
+  "I_100_30_S_1-99_1": {
+    "suite": "Large",
+    "n": 100,
+    "m": 30,
+    "setup_range": "1-99",
+    "fanjul_2019_mip_cmax": 52
+  },
+  "I_100_30_S_1-124_1": {
+    "suite": "Large",
+    "n": 100,
+    "m": 30,
+    "setup_range": "1-124",
+    "fanjul_2019_mip_cmax": 60
+  },
+  "I_150_10_S_1-9_1": {
+    "suite": "Large",
+    "n": 150,
+    "m": 10,
+    "setup_range": "1-9",
+    "fanjul_2019_mip_cmax": 173
+  },
+  "I_150_10_S_1-49_1": {
+    "suite": "Large",
+    "n": 150,
+    "m": 10,
+    "setup_range": "1-49",
+    "fanjul_2019_mip_cmax": 214
+  },
+  "I_150_10_S_1-99_1": {
+    "suite": "Large",
+    "n": 150,
+    "m": 10,
+    "setup_range": "1-99",
+    "fanjul_2019_mip_cmax": 241
+  },
+  "I_150_10_S_1-124_1": {
+    "suite": "Large",
+    "n": 150,
+    "m": 10,
+    "setup_range": "1-124",
+    "fanjul_2019_mip_cmax": 268
+  },
+  "I_150_15_S_1-9_1": {
+    "suite": "Large",
+    "n": 150,
+    "m": 15,
+    "setup_range": "1-9",
+    "fanjul_2019_mip_cmax": 88
+  },
+  "I_150_15_S_1-49_1": {
+    "suite": "Large",
+    "n": 150,
+    "m": 15,
+    "setup_range": "1-49",
+    "fanjul_2019_mip_cmax": 128
+  },
+  "I_150_15_S_1-99_1": {
+    "suite": "Large",
+    "n": 150,
+    "m": 15,
+    "setup_range": "1-99",
+    "fanjul_2019_mip_cmax": 151
+  },
+  "I_150_15_S_1-124_1": {
+    "suite": "Large",
+    "n": 150,
+    "m": 15,
+    "setup_range": "1-124",
+    "fanjul_2019_mip_cmax": 177
+  },
+  "I_150_20_S_1-9_1": {
+    "suite": "Large",
+    "n": 150,
+    "m": 20,
+    "setup_range": "1-9",
+    "fanjul_2019_mip_cmax": 65
+  },
+  "I_150_20_S_1-49_1": {
+    "suite": "Large",
+    "n": 150,
+    "m": 20,
+    "setup_range": "1-49",
+    "fanjul_2019_mip_cmax": 85
+  },
+  "I_150_20_S_1-99_1": {
+    "suite": "Large",
+    "n": 150,
+    "m": 20,
+    "setup_range": "1-99",
+    "fanjul_2019_mip_cmax": 105
+  },
+  "I_150_20_S_1-124_1": {
+    "suite": "Large",
+    "n": 150,
+    "m": 20,
+    "setup_range": "1-124",
+    "fanjul_2019_mip_cmax": 121
+  },
+  "I_150_25_S_1-9_1": {
+    "suite": "Large",
+    "n": 150,
+    "m": 25,
+    "setup_range": "1-9",
+    "fanjul_2019_mip_cmax": 41
+  },
+  "I_150_25_S_1-49_1": {
+    "suite": "Large",
+    "n": 150,
+    "m": 25,
+    "setup_range": "1-49",
+    "fanjul_2019_mip_cmax": 67
+  },
+  "I_150_25_S_1-99_1": {
+    "suite": "Large",
+    "n": 150,
+    "m": 25,
+    "setup_range": "1-99",
+    "fanjul_2019_mip_cmax": 97
+  },
+  "I_150_25_S_1-124_1": {
+    "suite": "Large",
+    "n": 150,
+    "m": 25,
+    "setup_range": "1-124",
+    "fanjul_2019_mip_cmax": 113
+  },
+  "I_150_30_S_1-9_1": {
+    "suite": "Large",
+    "n": 150,
+    "m": 30,
+    "setup_range": "1-9",
+    "fanjul_2019_mip_cmax": 31
+  },
+  "I_150_30_S_1-49_1": {
+    "suite": "Large",
+    "n": 150,
+    "m": 30,
+    "setup_range": "1-49",
+    "fanjul_2019_mip_cmax": 54
+  },
+  "I_150_30_S_1-99_1": {
+    "suite": "Large",
+    "n": 150,
+    "m": 30,
+    "setup_range": "1-99",
+    "fanjul_2019_mip_cmax": 83
+  },
+  "I_150_30_S_1-124_1": {
+    "suite": "Large",
+    "n": 150,
+    "m": 30,
+    "setup_range": "1-124",
+    "fanjul_2019_mip_cmax": 92
+  },
+  "I_200_10_S_1-9_1": {
+    "suite": "Large",
+    "n": 200,
+    "m": 10,
+    "setup_range": "1-9",
+    "fanjul_2019_mip_cmax": 241
+  },
+  "I_200_10_S_1-49_1": {
+    "suite": "Large",
+    "n": 200,
+    "m": 10,
+    "setup_range": "1-49",
+    "fanjul_2019_mip_cmax": 264
+  },
+  "I_200_10_S_1-99_1": {
+    "suite": "Large",
+    "n": 200,
+    "m": 10,
+    "setup_range": "1-99",
+    "fanjul_2019_mip_cmax": 327
+  },
+  "I_200_10_S_1-124_1": {
+    "suite": "Large",
+    "n": 200,
+    "m": 10,
+    "setup_range": "1-124",
+    "fanjul_2019_mip_cmax": 323
+  },
+  "I_200_15_S_1-9_1": {
+    "suite": "Large",
+    "n": 200,
+    "m": 15,
+    "setup_range": "1-9",
+    "fanjul_2019_mip_cmax": 121
+  },
+  "I_200_15_S_1-49_1": {
+    "suite": "Large",
+    "n": 200,
+    "m": 15,
+    "setup_range": "1-49",
+    "fanjul_2019_mip_cmax": 151
+  },
+  "I_200_15_S_1-99_1": {
+    "suite": "Large",
+    "n": 200,
+    "m": 15,
+    "setup_range": "1-99",
+    "fanjul_2019_mip_cmax": 177
+  },
+  "I_200_15_S_1-124_1": {
+    "suite": "Large",
+    "n": 200,
+    "m": 15,
+    "setup_range": "1-124",
+    "fanjul_2019_mip_cmax": 197
+  },
+  "I_200_20_S_1-9_1": {
+    "suite": "Large",
+    "n": 200,
+    "m": 20,
+    "setup_range": "1-9",
+    "fanjul_2019_mip_cmax": 69
+  },
+  "I_200_20_S_1-49_1": {
+    "suite": "Large",
+    "n": 200,
+    "m": 20,
+    "setup_range": "1-49",
+    "fanjul_2019_mip_cmax": 114
+  },
+  "I_200_20_S_1-99_1": {
+    "suite": "Large",
+    "n": 200,
+    "m": 20,
+    "setup_range": "1-99",
+    "fanjul_2019_mip_cmax": 138
+  },
+  "I_200_20_S_1-124_1": {
+    "suite": "Large",
+    "n": 200,
+    "m": 20,
+    "setup_range": "1-124",
+    "fanjul_2019_mip_cmax": 177
+  },
+  "I_200_25_S_1-9_1": {
+    "suite": "Large",
+    "n": 200,
+    "m": 25,
+    "setup_range": "1-9",
+    "fanjul_2019_mip_cmax": 52
+  },
+  "I_200_25_S_1-49_1": {
+    "suite": "Large",
+    "n": 200,
+    "m": 25,
+    "setup_range": "1-49",
+    "fanjul_2019_mip_cmax": 84
+  },
+  "I_200_25_S_1-99_1": {
+    "suite": "Large",
+    "n": 200,
+    "m": 25,
+    "setup_range": "1-99",
+    "fanjul_2019_mip_cmax": 136
+  },
+  "I_200_25_S_1-124_1": {
+    "suite": "Large",
+    "n": 200,
+    "m": 25,
+    "setup_range": "1-124",
+    "fanjul_2019_mip_cmax": 132
+  },
+  "I_200_30_S_1-9_1": {
+    "suite": "Large",
+    "n": 200,
+    "m": 30,
+    "setup_range": "1-9",
+    "fanjul_2019_mip_cmax": 41
+  },
+  "I_200_30_S_1-49_1": {
+    "suite": "Large",
+    "n": 200,
+    "m": 30,
+    "setup_range": "1-49",
+    "fanjul_2019_mip_cmax": 88
+  },
+  "I_200_30_S_1-99_1": {
+    "suite": "Large",
+    "n": 200,
+    "m": 30,
+    "setup_range": "1-99",
+    "fanjul_2019_mip_cmax": 108
+  },
+  "I_200_30_S_1-124_1": {
+    "suite": "Large",
+    "n": 200,
+    "m": 30,
+    "setup_range": "1-124",
+    "fanjul_2019_mip_cmax": 132
+  },
+  "I_250_10_S_1-9_1": {
+    "suite": "Large",
+    "n": 250,
+    "m": 10,
+    "setup_range": "1-9",
+    "fanjul_2019_mip_cmax": 262
+  },
+  "I_250_10_S_1-49_1": {
+    "suite": "Large",
+    "n": 250,
+    "m": 10,
+    "setup_range": "1-49",
+    "fanjul_2019_mip_cmax": 342
+  },
+  "I_250_10_S_1-99_1": {
+    "suite": "Large",
+    "n": 250,
+    "m": 10,
+    "setup_range": "1-99",
+    "fanjul_2019_mip_cmax": 368
+  },
+  "I_250_10_S_1-124_1": {
+    "suite": "Large",
+    "n": 250,
+    "m": 10,
+    "setup_range": "1-124",
+    "fanjul_2019_mip_cmax": 377
+  },
+  "I_250_15_S_1-9_1": {
+    "suite": "Large",
+    "n": 250,
+    "m": 15,
+    "setup_range": "1-9",
+    "fanjul_2019_mip_cmax": 134
+  },
+  "I_250_15_S_1-49_1": {
+    "suite": "Large",
+    "n": 250,
+    "m": 15,
+    "setup_range": "1-49",
+    "fanjul_2019_mip_cmax": 182
+  },
+  "I_250_15_S_1-99_1": {
+    "suite": "Large",
+    "n": 250,
+    "m": 15,
+    "setup_range": "1-99",
+    "fanjul_2019_mip_cmax": 227
+  },
+  "I_250_15_S_1-124_1": {
+    "suite": "Large",
+    "n": 250,
+    "m": 15,
+    "setup_range": "1-124",
+    "fanjul_2019_mip_cmax": 240
+  },
+  "I_250_20_S_1-9_1": {
+    "suite": "Large",
+    "n": 250,
+    "m": 20,
+    "setup_range": "1-9",
+    "fanjul_2019_mip_cmax": 90
+  },
+  "I_250_20_S_1-49_1": {
+    "suite": "Large",
+    "n": 250,
+    "m": 20,
+    "setup_range": "1-49",
+    "fanjul_2019_mip_cmax": 126
+  },
+  "I_250_20_S_1-99_1": {
+    "suite": "Large",
+    "n": 250,
+    "m": 20,
+    "setup_range": "1-99",
+    "fanjul_2019_mip_cmax": 179
+  },
+  "I_250_20_S_1-124_1": {
+    "suite": "Large",
+    "n": 250,
+    "m": 20,
+    "setup_range": "1-124",
+    "fanjul_2019_mip_cmax": 201
+  },
+  "I_250_25_S_1-9_1": {
+    "suite": "Large",
+    "n": 250,
+    "m": 25,
+    "setup_range": "1-9",
+    "fanjul_2019_mip_cmax": 64
+  },
+  "I_250_25_S_1-49_1": {
+    "suite": "Large",
+    "n": 250,
+    "m": 25,
+    "setup_range": "1-49",
+    "fanjul_2019_mip_cmax": 109
+  },
+  "I_250_25_S_1-99_1": {
+    "suite": "Large",
+    "n": 250,
+    "m": 25,
+    "setup_range": "1-99",
+    "fanjul_2019_mip_cmax": 131
+  },
+  "I_250_25_S_1-124_1": {
+    "suite": "Large",
+    "n": 250,
+    "m": 25,
+    "setup_range": "1-124",
+    "fanjul_2019_mip_cmax": 155
+  },
+  "I_250_30_S_1-9_1": {
+    "suite": "Large",
+    "n": 250,
+    "m": 30,
+    "setup_range": "1-9",
+    "fanjul_2019_mip_cmax": 62
+  },
+  "I_250_30_S_1-49_1": {
+    "suite": "Large",
+    "n": 250,
+    "m": 30,
+    "setup_range": "1-49",
+    "fanjul_2019_mip_cmax": 85
+  },
+  "I_250_30_S_1-99_1": {
+    "suite": "Large",
+    "n": 250,
+    "m": 30,
+    "setup_range": "1-99",
+    "fanjul_2019_mip_cmax": 140
+  },
+  "I_250_30_S_1-124_1": {
+    "suite": "Large",
+    "n": 250,
+    "m": 30,
+    "setup_range": "1-124",
+    "fanjul_2019_mip_cmax": 131
+  }
+}

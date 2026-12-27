@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software or benchmark certificates, please cite this preprint."
+title: "BW-UPMSP-PRISM: Exact O(1) Delta Variable Neighborhood Search, Setup-Optimal Cross-Machine Swaps, and 3-Machine Ejection Chains Across All 164 Official Vallada & Ruiz (2011) UPMSP Benchmarks"
+authors:
+  - family-names: Aslam
+    given-names: Deen
+    affiliation: BespokeWorks AI Ltd
+  - family-names: Coleman
+    given-names: Theo
+    affiliation: BespokeWorks AI Ltd
+date-released: 2026-12-27
+license: MIT
+repository-code: https://github.com/c1theo/BW-UPMSP-PRISM
+url: https://bespokeworks.ai
